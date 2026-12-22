@@ -82,7 +82,7 @@ Otros modos: `./bfs_vuelos --desde MAD` (aeropuertos alcanzables con k vuelos) y
 
 ## Cómo funciona
 
-**Modelo.** Los aeropuertos son los nodos y los vuelos directos, las aristas. El grafo es dirigido (que haya vuelo de A a B no implica que lo haya de B a A) y sin pesos: cada arista es un vuelo. Por eso el número de vuelos de una ruta es la longitud del camino. Se guarda con **listas de adyacencia**, porque hay muchas menos aristas que n² .
+**Modelo.** Los aeropuertos son los nodos y los vuelos directos, las aristas. El grafo es dirigido (que haya vuelo de A a B no implica que lo haya de B a A) y sin pesos: cada arista es un vuelo. Por eso el número de vuelos de una ruta es la longitud del camino. Se guarda con **listas de adyacencia**, porque hay muchas menos aristas que n².
 
 **BFS.** Recorre el grafo por niveles con una cola: primero los aeropuertos a 1 vuelo del origen, luego los que están a 2, etc. Así, la primera vez que llega al destino lo hace con el menor número de vuelos. El array `marca` guarda el padre de cada nodo (−1 = no visitado, 0 = raíz), y con él se reconstruye la ruta desde el destino. Coste: O(n + a).
 
