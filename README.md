@@ -102,8 +102,8 @@ Experimento con **2.000 pares de aeropuertos al azar** (semilla 42):
 
 | Pregunta | Respuesta |
 |---|---|
-| ¿Cuántos vuelos hacen falta en general? | De media 3,94; lo habitual son 3 o 4, y el máximo, 9. El 2,9 % de los pares no tiene ruta |
-| ¿A dónde se llega desde Madrid? | A 3.209 de 3.256 aeropuertos; el 86 % de ellos con 3 vuelos o menos |
+| ¿Cuántos vuelos hacen falta en general? | De media 3,94. Lo habitual son 3 o 4, y el máximo, 9. El 2,9 % de los pares no tiene ruta |
+| ¿A dónde se llega desde Madrid? | A 3.209 de 3.256 aeropuertos, el 86 % de ellos con 3 vuelos o menos |
 | ¿Cuánto ahorran las variantes? | La parada temprana explora unas 6 veces menos nodos que la BFS completa |
 | ¿Importa qué ruta mínima se elige? | Sí: la BFS clásica recorre de media un 20,5 % más de km que la de desempate |
 
