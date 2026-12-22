@@ -1,0 +1,6 @@
+# Los globos llevan d3 dentro: son archivos generados, no código del proyecto
+resultados/*.html linguist-generated
+
+# Librería y datos externos
+d3.v7.min.js linguist-vendored
+paises.geojson linguist-vendored
