@@ -1,0 +1,15 @@
+# Ejecutable del programa C++ (se genera al compilar)
+bfs_vuelos
+bfs_vuelos.exe
+
+# Caché de Python
+__pycache__/
+*.pyc
+
+# Salidas que se generan en la carpeta principal al ejecutar los scripts por separado
+# (las de ejemplo están en resultados/)
+/globo_*.html
+/globo_*.png
+/grafica_*.png
+/experimento.csv
+/alcance_*.csv
