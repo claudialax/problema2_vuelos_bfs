@@ -1,5 +1,6 @@
-# Los globos llevan d3 dentro: son archivos generados, no código del proyecto
-resultados/*.html linguist-generated
+# Los globos llevan d3 dentro: no son código del proyecto
+resultados/** linguist-vendored
+*.html linguist-detectable=false
 
 # Librería y datos externos
 d3.v7.min.js linguist-vendored
